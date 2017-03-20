@@ -28,12 +28,15 @@ In your eslintrc (or its equivalent) add
 
 
 ## Parents:
-  eslint-config-plural extends airbnb-base style guide, appending our artistic rules
+eslint-config-plural extends airbnb-base style guide, appending our artistic rules
 
 
 ## Lints:
   - es6
   - react
   - react native
+
+## Changelog
+Check the [changelog](https://github.com/pluralcom/eslint-config-plural/releases) for version details.
 
 # };
